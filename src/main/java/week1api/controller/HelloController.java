@@ -11,7 +11,7 @@ public class HelloController {
 
     @GetMapping("/api/hello")
     public String hello() {
-        return "Brown-Gant, Welcome to CIS-530 Course!";
+        return "Welcome to CIS 530 - Week 1 REST API!";
     }
 
     @GetMapping("/api/info")
@@ -22,6 +22,8 @@ public class HelloController {
         data.put("course", "CIS 530");
         data.put("week", 1);
         data.put("technology", "Spring Boot 4");
+        data.put("university", "Bellevue University");
+        data.put("semester", "Winter 2026");
 
         return data;
     }
